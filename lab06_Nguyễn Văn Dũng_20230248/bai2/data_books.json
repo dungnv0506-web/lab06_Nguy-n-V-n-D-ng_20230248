@@ -1,0 +1,11 @@
+[
+  {
+    "code": "B001",
+    "title": "Lập trình PHP",
+    "author": "Nguyễn Văn A",
+    "year": 2020,
+    "category": "Giáo trình",
+    "quantity": 5,
+    "created_at": "2026-01-11 12:34:00"
+  }
+]

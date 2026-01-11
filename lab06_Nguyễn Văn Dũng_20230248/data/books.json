@@ -1,0 +1,20 @@
+[
+    {
+        "code": "69346",
+        "title": "cc",
+        "author": "dung",
+        "year": 2015,
+        "category": "Giáo trình",
+        "quantity": 3,
+        "created_at": "2026-01-11 12:04:14"
+    },
+    {
+        "code": "12345",
+        "title": "rrr",
+        "author": "dung",
+        "year": 2017,
+        "category": "Văn học",
+        "quantity": 5,
+        "created_at": "2026-01-11 12:04:56"
+    }
+]

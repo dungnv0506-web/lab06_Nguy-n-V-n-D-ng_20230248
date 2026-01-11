@@ -1,0 +1,14 @@
+[
+    {
+        "id": "BR1768131511107",
+        "member_code": "20230248@eaut.edu.vn",
+        "book_code": "12345",
+        "borrow_date": "2026-01-11",
+        "days": 14,
+        "due_date": "2026-01-25",
+        "status": "Đã trả",
+        "created_at": "2026-01-11 12:38:31",
+        "returned_date": "2026-01-11",
+        "updated_at": "2026-01-11 12:45:26"
+    }
+]

@@ -1,0 +1,37 @@
+{
+    "id": "INV20260111132142903",
+    "customer": {
+        "name": "Dũng Nguyễn Văn",
+        "email": "20230248@eaut.edu.vn",
+        "phone": "0367968309"
+    },
+    "items": [
+        {
+            "name": "Điện thoại",
+            "qty": 2,
+            "price": 5000000,
+            "line_total": 10000000
+        },
+        {
+            "name": "Máy tính",
+            "qty": 1,
+            "price": 19999999,
+            "line_total": 19999999
+        },
+        {
+            "name": "Bàn phím",
+            "qty": 4,
+            "price": 500000,
+            "line_total": 2000000
+        }
+    ],
+    "subtotal": 31999999,
+    "discount_percent": 5,
+    "discount_amount": 1599999.9500000002,
+    "after_discount": 30399999.05,
+    "vat_percent": 9.99,
+    "vat_amount": 3036959.9050950003,
+    "total": 33436958.955095,
+    "payment_method": "Chuyển khoản",
+    "created_at": "2026-01-11 13:21:42"
+}
